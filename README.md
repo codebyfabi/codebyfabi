@@ -1,6 +1,6 @@
 Olá, eu sou a Fabiana 👋
 
-Estudante de Análise e Desenvolvimento de Sistemas (ADS) em transição de carreira para a área de tecnologia. Atualmente trabalho no varejo, enquanto construo minha base prática em programação com foco em Python e fundamentos de desenvolvimento de software.
+Estudante de Análise e Desenvolvimento de Sistemas (ADS) em transição de carreira para a área de tecnologia. Atualmente trabalho como estágiaria de TI, enquanto construo minha base prática em programação com foco em Python e me aprofundo em análise de dados com SQL.
 
 O que estou desenvolvendo
 
